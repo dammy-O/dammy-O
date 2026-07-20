@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**dammy-O/dammy-O** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Damilola 👋
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst with a background in Microbiology and Public Health.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming raw data into meaningful insights that support better business decisions.
+
+## 🛠 Skills
+
+- Microsoft Excel
+
+- SQL
+
+- Data Cleaning
+
+- Pivot Tables
+
+- Dashboard Development
+
+- Data Visualization
+
+## 📂 Featured Project
+
+📊 Supermarket Sales Dashboard (Excel)
+
+An interactive dashboard built in Microsoft Excel to analyze supermarket sales performance, identify trends, and support data-driven decision-making.
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+
+- Power BI
+
+- Python for Data Analysis
+
+## 🎯 Career Goal
+
+To become a data analyst who solves real business problems through data-driven insights and effective storytelling.
+
+Thanks for visiting my profile
